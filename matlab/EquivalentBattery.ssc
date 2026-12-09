@@ -1,0 +1,28 @@
+component EquivalentBattery
+% Simplified Simscape electrical equivalent battery component reference.
+% Positive current is discharge from p to n. Parameters are illustrative.
+nodes
+    p = foundation.electrical.electrical;
+    n = foundation.electrical.electrical;
+end
+parameters
+    Vnom = {360,'V'};
+    R0 = {0.075,'Ohm'};
+    SOC0 = {0.92,'1'};
+    Capacity = {60,'A*hr'};
+end
+variables (Access=private)
+    i = {0,'A'};
+    soc = {SOC0,'1'};
+end
+branches
+    i : p.i -> n.i;
+end
+equations
+    let
+        ocv = Vnom*(0.90 + 0.10*soc + 0.012*sin(pi*soc));
+    in
+        p.v - n.v == ocv - i*R0;
+        der(soc) == -i/Capacity;
+    end
+end

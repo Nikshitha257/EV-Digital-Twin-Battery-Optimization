@@ -1,0 +1,14 @@
+{
+  "capacity_ah": 60.0,
+  "nominal_voltage_v": 360.0,
+  "internal_resistance_ohm": 0.075,
+  "initial_soc": 0.92,
+  "initial_temperature_c": 25.0,
+  "ambient_temperature_c": 25.0,
+  "thermal_capacity_j_per_c": 18000.0,
+  "cooling_w_per_c": 18.0,
+  "max_discharge_power_kw": 90.0,
+  "max_charge_power_kw": 35.0,
+  "max_temperature_c": 55.0,
+  "min_soc": 0.08
+}

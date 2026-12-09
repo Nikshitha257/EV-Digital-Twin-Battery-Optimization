@@ -1,0 +1,15 @@
+{
+  "pytest": "................                                                         [100%]\n16 passed in 0.11s",
+  "compileall": "passed",
+  "training": "python train_lstm.py --epochs 25 completed",
+  "normal": "python run_experiment.py --duration 1800 completed",
+  "stress": "python run_experiment.py --duration 600 --initial-soc .30 --model --output outputs/stress completed",
+  "not_run": [
+    "MATLAB/Simulink/Simscape",
+    "ESP32 compile and hardware",
+    "MQTT broker",
+    "Streamlit runtime",
+    "type checker and linter (not installed)",
+    "GitHub Actions remote run"
+  ]
+}

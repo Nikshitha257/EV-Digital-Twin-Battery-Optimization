@@ -1,0 +1,8 @@
+{
+  "low_soc_threshold": 0.25,
+  "critical_soc_threshold": 0.12,
+  "high_temp_threshold_c": 48.0,
+  "moderate_power_limit_kw": 55.0,
+  "critical_power_limit_kw": 30.0,
+  "regen_limit_kw": 25.0
+}
